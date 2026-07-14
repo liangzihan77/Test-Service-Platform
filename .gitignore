@@ -1,0 +1,9 @@
+.runtime/
+.obsidian/
+/package-lock.json
+backend/target/
+frontend/node_modules/
+frontend/dist/
+upload/
+logs/
+*.log
